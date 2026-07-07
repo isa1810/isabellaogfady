@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>12th of June 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="site-shell">
+    <section id="passwordScreen" class="screen active hero-screen">
+      <div class="floral-overlay"></div>
+      <div class="card entrance-card">
+        <p class="date-title">12th of June 2027</p>
+        <div class="gold-line"></div>
+        <label for="passwordInput" class="label">Password</label>
+        <input id="passwordInput" type="password" autocomplete="off" inputmode="numeric" />
+        <button id="enterBtn" class="primary-btn">Enter</button>
+        <p id="errorMsg" class="error-msg" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="languageScreen" class="screen">
+      <div class="card language-card">
+        <p class="small-kicker">Choose your language</p>
+        <button class="language-btn" data-lang="da">Dansk</button>
+        <button class="language-btn" data-lang="en">English</button>
+      </div>
+    </section>
+
+    <section id="contentScreen" class="screen content-screen">
+      <div class="content-card">
+        <p class="kicker">SAVE THE DATE</p>
+        <div class="gold-line"></div>
+
+        <div id="daContent" class="lang-content hidden">
+          <p>Det er med stor glæde, at vi inviterer dig/jer til at fejre vores bryllup.</p>
+          <p>Vi er i gang med at forberede vores bryllup, og vi glæder os til at dele flere detaljer med dig/jer, efterhånden som den store dag nærmer sig.</p>
+          <p>Indtil da håber vi blot, at du/I vil sætte kryds i kalenderen.</p>
+          <h1>12. juni 2027</h1>
+        </div>
+
+        <div id="enContent" class="lang-content hidden">
+          <p>It is with great joy that we invite you to celebrate our wedding with us.</p>
+          <p>We are currently preparing for our wedding and look forward to sharing more details with you as the big day approaches.</p>
+          <p>For now, we simply ask that you save the date.</p>
+          <h1>12th of June 2027</h1>
+        </div>
+
+        <div class="countdown" aria-label="Countdown to wedding">
+          <div><strong id="days">0</strong><span>Days</span></div>
+          <div><strong id="hours">0</strong><span>Hours</span></div>
+          <div><strong id="minutes">0</strong><span>Minutes</span></div>
+          <div><strong id="seconds">0</strong><span>Seconds</span></div>
+        </div>
+      </div>
+
+      <section class="coming-section">
+        <p class="coming-title">Coming Soon</p>
+        <div id="lockedGrid" class="locked-grid"></div>
+      </section>
+    </section>
+  </main>
+
+  <div id="toast" class="toast">Coming Soon</div>
+  <script src="script.js"></script>
+</body>
+</html>
